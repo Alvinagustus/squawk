@@ -2,8 +2,8 @@
 
 It works out the minute at which a plan will stop working, sets one Sprite automation
 for that minute and lets the Sprite sleep. When it wakes it looks at the plan again and
-prepares a new time and a message for whatever no longer fits. It never removes a job
-and never sends anything.
+prepares a new time and a message for whatever no longer fits. It tells the person
+themselves, if they asked for that. It never removes a job and never writes to anybody else.
 """
 
 import asyncio
@@ -16,7 +16,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import ai, store
+from . import ai, notify, store
 from .plan import judge, late, open_tasks, slack
 
 NAME = "squawk-watch"
@@ -82,7 +82,10 @@ async def check(plan_id: str, now: float) -> int:
     plan.setdefault("log", []).append(
         {"at": now, "over": running["title"] if running else None, "ended": now >= plan["stop"], "late": [t["title"] for t in lost]}
     )
+    verdict = judge(plan, now)
     store.save(plan)
+    if verdict["state"] == "short":
+        await notify.tell(plan, verdict["say"])
     return sum(bool(p["message"]) for p in proposals.values())
 
 

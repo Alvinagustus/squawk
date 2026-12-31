@@ -10,16 +10,16 @@ Say everything you have to do tonight and when you stop. A control tower treats 
 2. The tower answers out loud: "4 planes, and you're 20 minutes short. Which one do I turn away?"
 3. You pick. It writes the message to whoever was waiting. You send it yourself.
 4. It clears one job at a time. If a job runs over and breaks the night, it says so.
-5. Close the page and it sleeps. It wakes itself at the minute your plan breaks, works out new times, and writes them down for when you come back.
+5. Close the page and it sleeps. It wakes itself at the minute your plan breaks, works out new times, and writes them down for when you come back. Tap "Notify me" and it tells you right then.
 6. On your own copy, it remembers how long things really took. "Pay my taxes, you said 1 hour, but last time it took 1 hour and 35 minutes."
 
-It never drops a job by itself and never sends anything.
+It never drops a job by itself, and it never writes to anyone but you.
 
 ## How it uses Sprites
 
 - **It sets its own alarm.** The app works out when a plan will fail and points one Sprite automation at that minute. The Sprite wakes, checks, sets the next alarm and goes back to sleep. Nothing polls. See [watch.py](squawk/watch.py).
 - **It keeps your nights on its own disk.** One SQLite file holds the plans, so what it knows about you lives in your Sprite.
-- **It holds no keys.** Speech and the AI model are reached through Sprite connectors, which add the credentials outside the machine.
+- **It holds no provider keys.** Speech and the AI model are reached through Sprite connectors, which add the credentials outside the machine. The one key on its disk is one it makes itself, to sign its notifications.
 
 ## Who does what
 
@@ -44,7 +44,7 @@ What this doesn't show: the voices weren't human, and Squawk isn't better at sum
 
 - It speaks and understands English.
 - It takes up to 15 jobs a night.
-- It doesn't send notifications. Open the same link to see what it found.
+- Notifications come through your browser. On Android they should arrive with the browser closed. On a computer the browser has to be running, or they wait up to four hours for it to open. On an iPhone you have to add Squawk to your home screen first. Only Firefox on a computer has been tested. Without a notification, open the same link to see what it found.
 - A real time counts only if you press "It's done" when you finish. Jobs marked more than an hour after the night ended are ignored.
 - Anyone with a plan's link can open that plan. Guest plans are deleted after a day.
 

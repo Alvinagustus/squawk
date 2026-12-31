@@ -7,6 +7,8 @@
   <title>Squawk</title>
   <meta name="description" content="Say everything you have to do tonight. The tower tells you what won't fit.">
   <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/static/icon.png">
+  <link rel="manifest" href="/static/app.webmanifest">
   <link rel="preload" href="/static/schibsted-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/static/style.css">
   <script src="/static/radio.js" defer></script>
@@ -45,7 +47,7 @@
   </section>
 
   <footer>
-    <p>Your voice and words go to Deepgram and an AI model to be understood. Recordings aren't kept, and <span id="kept">your plan is deleted after a day</span>. Squawk never sends a message for you.</p>
+    <p>Your voice and words go to Deepgram and an AI model to be understood. Recordings aren't kept, and <span id="kept">your plan is deleted after a day</span>. Notifications go through your browser's own push service, encrypted. Squawk never writes to anyone else for you.</p>
     <button id="again" type="button" hidden>Start a new night</button>
   </footer>
 

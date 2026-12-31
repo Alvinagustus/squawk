@@ -1,0 +1,7 @@
+{
+  "name": "Squawk",
+  "display": "standalone",
+  "background_color": "#ff5a1f",
+  "theme_color": "#ff5a1f",
+  "icons": [{ "src": "/static/icon.png", "sizes": "512x512", "type": "image/png" }]
+}

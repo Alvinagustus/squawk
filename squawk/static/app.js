@@ -13,6 +13,7 @@ let recording = null;
 let pieces = null;
 let test = null;        // when the 60 second test began, and how long it took
 let arriving = false;
+let device = null;      // this browser's address for notifications, once it has one
 // Set when this night follows one the owner kept, as in /#next-<plan>.
 const after = location.hash.startsWith("#next-") ? location.hash.slice(6) : "";
 
@@ -157,6 +158,38 @@ async function skipAhead() {
     })();
   });
   await show(await answer);
+}
+
+// Notifications
+
+const canNotify = "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+const onPhoneFromApple = /iPhone|iPad/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const notified = () => device && plan.devices.includes(device.toJSON().keys.p256dh.replace(/=+$/, ""));
+
+const setNotify = async (on) =>
+  show(await post(`/api/plans/${plan.id}/notify`, { ...device.toJSON(), on }), false);
+
+async function notifyMe() {
+  if (await Notification.requestPermission() !== "granted") {
+    throw new Error("Your browser is blocking my notifications. Allow them for this site, then ask me again.");
+  }
+  await navigator.serviceWorker.register("/worker.js");
+  const { key } = await (await call("/api/push-key")).json();
+  const { pushManager } = await navigator.serviceWorker.ready;
+  try {
+    device = await pushManager.getSubscription() ?? await pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key });
+  } catch {
+    throw new Error("Your browser couldn't set up notifications. Open this night's link when you want to check.");
+  }
+  await setNotify(true);
+}
+
+function notifyLine() {
+  if (plan.state !== "clear" || plan.skipped) return [];
+  if (!canNotify) return onPhoneFromApple ? [line("Add me to your home screen and I can notify you when this breaks.")] : [];
+  return [notified()
+    ? line("I'll notify you when this breaks. ", phrase("Don't", "choice", () => setNotify(false)), ".")
+    : line(phrase("Notify me", "choice", notifyMe), " when this breaks, even if I close the page.")];
 }
 
 // Sound
@@ -363,6 +396,7 @@ function drawJobs(order, late) {
     }
     lines.push(line(...parts));
   }
+  lines.push(...notifyLine());
   if (order.length && !test) {
     const link = phrase("Copy this night's link", "choice", async () => {
       await navigator.clipboard.writeText(location.href);
@@ -552,7 +586,7 @@ document.fonts.ready.then(fit);
 
 // Time passes while the page is open, even in a background tab, so ask again every minute and
 // speak up when the plan stops working. Not while someone is in the middle of something.
-setInterval(async () => {
+async function refresh() {
   if (!plan || mode !== "plan" || chosen || note) return;
   if (!["short", "clear"].includes(plan.state) || document.activeElement?.matches("input, textarea")) return;
   const before = plan.state;
@@ -564,9 +598,17 @@ setInterval(async () => {
   } catch {
     // The next tick will try again.
   }
-}, 60000);
+}
+setInterval(refresh, 60000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });
 
 draw();
+if (canNotify) {
+  navigator.serviceWorker.getRegistration().then((worker) => worker?.pushManager.getSubscription()).then((found) => {
+    device = found ?? null;
+    if (device && plan && mode === "plan") draw();
+  }).catch(() => {});
+}
 if (location.hash.length > 10 && !after) {
   call(`/api/plans/${encodeURIComponent(location.hash.slice(1))}`)
     .then((response) => show(response, false))
@@ -581,6 +623,6 @@ call("/api/wakes").then((response) => response.json()).then(({ count, last, owne
   }
   if (!count) return;
   const when = new Date(last * 1000).toLocaleString("en-US", { month: "long", day: "numeric", hour: "numeric", minute: "2-digit" });
-  $("woke").textContent = `Close the page and I go to sleep. When your plan breaks or your night ends, I wake myself up and write down what to move. Open the same link to see it. I've done that ${count === 1 ? "once" : `${count} times`}, last on ${when}.`;
+  $("woke").textContent = `Close the page and I go to sleep. When your plan breaks or your night ends, I wake myself up and write down what to move. Ask me to notify you, or open the same link to see it. I've done that ${count === 1 ? "once" : `${count} times`}, last on ${when}.`;
   $("woke").hidden = false;
 }).catch(() => {});
