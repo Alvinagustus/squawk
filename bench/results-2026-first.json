@@ -1,0 +1,360 @@
+{
+ "ran_at": "2026-12-31T14:44:04+00:00",
+ "seed": 2026,
+ "nights": 20,
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
+ "totals": {
+  "quiet": {
+   "squawk": 18,
+   "alone": 19,
+   "jobs_right": 15
+  },
+  "crowd": {
+   "squawk": 15,
+   "alone": 13,
+   "jobs_right": 8
+  }
+ },
+ "rows": [
+  {
+   "said": "Tonight I have to water the plants, ten minutes. Then call my mom, which takes twenty minutes. Then fix my bike, an hour and a half. Then answer the landlord's email, that's an hour and a half. I stop at eleven twenty five.",
+   "voice": "aura-2-thalia-en",
+   "truth": 0,
+   "quiet": {
+    "heard": "The night, I have to water the plants. Ten minutes. Then call my mom, which takes twenty minutes. Then fix my bike. An hour and a half. Then answer the landlord's email. That's an hour and a half. I stop at 11:25.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 0
+   },
+   "crowd": {
+    "heard": "The night, I have to water the plants, which ten minutes. Then call my mom, which takes twenty minutes. Then fix my bike in an hour and a half. Then answer the landlord's email. That's an hour and a half. Stop at 11:25.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 0
+   }
+  },
+  {
+   "said": "Tonight I have to send the report to my boss, which takes forty five minutes. Then call the dentist, which takes five minutes. Then do the laundry, which takes forty five minutes, by nine o'clock. Then fix my bike, that's half an hour. I stop at eight forty.",
+   "voice": "aura-2-apollo-en",
+   "truth": 35,
+   "quiet": {
+    "heard": "Tonight, I have to send a report to my boss, which takes forty five minutes. Then call the dentist, which takes five minutes. Then do the laundry, which takes forty five minutes, by 09:00. Then fix my bike. That's half an hour. I stop at 08:40.",
+    "jobs_right": true,
+    "squawk": 35,
+    "alone": 35
+   },
+   "crowd": {
+    "heard": "Tonight, I have to send a report to my boss, which takes forty five minutes. I have to finish my Then call the dentist, which takes five minutes. Wash the dishes. Then do the laundry, which takes forty five minutes by 09:00. Then fix my biting. That's half an hour. Ten minutes. I stop at 08:40",
+    "jobs_right": false,
+    "squawk": 45,
+    "alone": 0
+   }
+  },
+  {
+   "said": "Tonight I have to water the plants, that's forty five minutes. Then call the dentist, fifteen minutes. Then call my mom, which takes an hour and a half. Then send the invoice, which takes twenty five minutes, by eight fifty five. Then do the laundry, five minutes. Then finish the slides, half an hour. I stop at eleven twenty.",
+   "voice": "aura-2-draco-en",
+   "truth": 0,
+   "quiet": {
+    "heard": "Tonight? I have to water the plants. That's forty five minutes. Then call the dentist, fifteen minutes. Then call my mom, which takes an hour and a half. Then send the invoice, which takes twenty five minutes by 08:55, then do the laundry five minutes, then finish the slides half an hour. I stop at 11:20.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 0
+   },
+   "crowd": {
+    "heard": "Tonight, I have to water the plants. That's forty five minutes. Then water the Then call the dentist fifteen minutes. Then call my mom, which takes an hour and nine. It takes fifty Then send the invoice, which takes twenty five minutes Then wash 08:54. Forty five. That's Then do the laundry for five minutes. Then finish the slides in half an hour. I stop at 11:20.",
+    "jobs_right": false,
+    "squawk": 0,
+    "alone": 0
+   }
+  },
+  {
+   "said": "Tonight I have to call my mom, that's an hour. Then send the invoice, which takes five minutes. Then wash the dishes, which takes an hour and a half. Then pack my suitcase, twenty minutes, by eight ten. Then finish my essay, which takes fifteen minutes. Then answer the landlord's email, five minutes. I stop at nine fifty.",
+   "voice": "aura-2-hyperion-en",
+   "truth": 35,
+   "quiet": {
+    "heard": "Tonight, I have to call my mom. That's an hour. Then send the invoice, which takes five minutes. Then wash the dishes, which takes an hour and a half. Then pack my suitcase, twenty minutes, by 08:10. Then finish my essay, which takes fifteen minutes. Then answer the landlord's email. Five minutes. I stop at 09:50.",
+    "jobs_right": true,
+    "squawk": 35,
+    "alone": 35
+   },
+   "crowd": {
+    "heard": "Tonight, I have to call my wife. That's an hour. Then send the invoice, takes five minutes. Then wash the dishes, which takes an hour and a half. Then pack my suitcase twenty minutes by 08:10, and then finish my essay, which takes fifteen minutes. Then enter the landlord's email. Five minutes. I stop at 09:50.",
+    "jobs_right": false,
+    "squawk": 35,
+    "alone": 35
+   }
+  },
+  {
+   "said": "Tonight I have to call my mom, which takes an hour. Then answer the landlord's email, forty five minutes. Then wash the dishes, forty minutes. Then water the plants, that's forty minutes. Then do the laundry, twenty minutes. Then fix my bike, which takes twenty five minutes, by eight fifty. I stop at eleven oh five.",
+   "voice": "aura-2-luna-en",
+   "truth": 0,
+   "quiet": {
+    "heard": "Tonight, I have to call my mom, which takes an hour. Then answer the landlord's email, forty five minutes. Then wash the dishes, forty minutes. Then one of the plants, that's forty minutes. Then do the laundry, twenty minutes. Then fix my bike, which takes twenty five minutes by 08:50. I stop at 11:05.",
+    "jobs_right": false,
+    "squawk": 0,
+    "alone": 0
+   },
+   "crowd": {
+    "heard": "Tonight, I have to call my mom, which takes an hour. Then answer the landlord's email to forty five minutes. Fine. Then wash the dishes, that's forty minutes. Then one of the plants, that's forty minutes. And then do the laundry, takes twenty minutes. Then fix my bike, which takes twenty five minutes by 08:50. I stop at 11:05.",
+    "jobs_right": false,
+    "squawk": 0,
+    "alone": 0
+   }
+  },
+  {
+   "said": "Tonight I have to fix my bike, which takes an hour. Then call my mom, five minutes. Then order groceries, twenty five minutes. Then finish my essay, that's half an hour. Then wash the dishes, forty five minutes. I stop at nine fifteen.",
+   "voice": "aura-2-thalia-en",
+   "truth": 40,
+   "quiet": {
+    "heard": "Tonight, I have to fix my bike, which takes an hour. Then call hi, mom. Five minutes. Then order groceries, twenty five minutes. Then finish my essay. That's half an hour. Then wash the dishes, Forty five minutes. I stop at 09:15.",
+    "jobs_right": true,
+    "squawk": 40,
+    "alone": 40
+   },
+   "crowd": {
+    "heard": "Tonight, I have to fix my bike, which takes an hour. Call my mom, five minutes. Then order groceries, twenty five minutes. That's an hour. Then finish my essay, that's half an hour. I Then wash the dishes. Ten Forty five minutes. I have invoice I stop at 09:15.",
+    "jobs_right": true,
+    "squawk": 40,
+    "alone": 40
+   }
+  },
+  {
+   "said": "Tonight I have to answer the landlord's email, which takes ten minutes. Then call the dentist, that's twenty minutes. Then water the plants, that's forty minutes. Then do the laundry, that's fifteen minutes. Then finish my essay, which takes forty five minutes, by eight ten. Then walk the dog, that's five minutes. I stop at nine twenty.",
+   "voice": "aura-2-apollo-en",
+   "truth": 5,
+   "quiet": {
+    "heard": "Tonight I have to answer the landlord's email which takes ten minutes. Then call the dentist, that's twenty minutes. Then water the plants, that's forty minutes. Then do the laundry, That's fifteen minutes. Then finish my essay, which takes forty five minutes by 08:10. Then walk the dog, that's five minutes. I stop at 09:20.",
+    "jobs_right": true,
+    "squawk": 5,
+    "alone": 5
+   },
+   "crowd": {
+    "heard": "Tonight, I have to answer the landlord's email, which takes ten minutes. Pay my taxes. Then call the dentist. That's twenty minutes. The printer. Then water the plants. That's forty minutes. Then water Then do the laundry. That's fifteen minutes. Fix Then finish my essay, which takes forty five minutes. I am on 08:10. Forty five. Then walk the dog. That's five minutes. I stop at 09:20.",
+    "jobs_right": false,
+    "squawk": 35,
+    "alone": 65
+   }
+  },
+  {
+   "said": "Tonight I have to wash the dishes, which takes forty minutes. Then answer the landlord's email, ten minutes. Then pay my taxes, five minutes. Then call the dentist, half an hour, by eight thirty five. I stop at eight forty.",
+   "voice": "aura-2-draco-en",
+   "truth": 0,
+   "quiet": {
+    "heard": "Tonight, I have to wash the dishes, which takes forty minutes. Then answer the landlord's email, ten minutes. Then pay my taxes, five minutes. Then call the dentist, half an hour by 08:35. I stop at 08:40.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 0
+   },
+   "crowd": {
+    "heard": "Tonight, I have to wash the dishes, which takes forty minutes. Then take my Then answer the landlord's email. Ten minutes. Wash the dishes. Then pay my taxes. Five months. Then call the dentist call the dentist, which takes half an hour. By 08:35, I stop at 08:40.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 0
+   }
+  },
+  {
+   "said": "Tonight I have to answer the landlord's email, fifteen minutes. Then finish my essay, which takes fifteen minutes. Then pack my suitcase, that's an hour and a half. Then send the invoice, which takes an hour. I stop at nine thirty five.",
+   "voice": "aura-2-hyperion-en",
+   "truth": 35,
+   "quiet": {
+    "heard": "Tonight, I have to answer the landlord's email fifteen minutes. Then finish my essay, which takes fifteen minutes. Then pack my suitcase. That's an hour and a half. Then send the invoice, which takes an hour. I stop at 09:35.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 35
+   },
+   "crowd": {
+    "heard": "Tonight, I have to answer the landlord's email in fifteen minutes. Then or then report to my I finish my essay, which takes fifteen minutes. I stop pack my suitcase. That's an hour and a half. Send an invoice for checks now. I stop at 09:35.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 0
+   }
+  },
+  {
+   "said": "Tonight I have to send the report to my boss, which takes fifteen minutes. Then call my mom, that's five minutes. Then wash the dishes, that's an hour. Then pay my taxes, which takes five minutes. Then fix the printer, that's forty five minutes, by eight thirty. Then water the plants, twenty minutes. I stop at nine forty five.",
+   "voice": "aura-2-luna-en",
+   "truth": 0,
+   "quiet": {
+    "heard": "Tonight, I have to send the report to my boss, which takes fifteen minutes. Then call my mom. That's five minutes. Then wash the dish That's an hour. Then pay my taxes, which takes five minutes. Then fix the printer, that's forty five minutes, by 08:30. Then water the plants, twenty minutes. May stop at 09:45.",
+    "jobs_right": false,
+    "squawk": 0,
+    "alone": 0
+   },
+   "crowd": {
+    "heard": "But tonight, have to send the report to my golf class, which takes fifteen minutes. Then call my mom. That's five minutes. Then wash the dish. Okay. That's an hour. Then pay my taxes, which takes five minutes. I can then fix the printer. That's forty five minutes. Soon by 08:30. One of the plants water the plants. Twenty minutes. My stuff at 09:45.",
+    "jobs_right": false,
+    "squawk": 0,
+    "alone": 0
+   }
+  },
+  {
+   "said": "Tonight I have to send the invoice, twenty five minutes. Then call my mom, fifteen minutes. Then wash the dishes, half an hour. Then call the dentist, that's fifteen minutes. Then answer the landlord's email, twenty five minutes. I stop at nine forty.",
+   "voice": "aura-2-thalia-en",
+   "truth": 0,
+   "quiet": {
+    "heard": "Tonight, I have to send the invoice, twenty five minutes. Then call my mom, fifteen minutes. Then wash the dishes, half an hour. Then call the dentist. That's fifteen minutes. Then answer the landlord's email, twenty five minutes. I stop at 09:40.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 0
+   },
+   "crowd": {
+    "heard": "Tonight, I have to send the invoice for twenty five minutes. Then call my mom. Fifteen minutes twenty three. Then wash the dishes for half an hour. Then call the dentist for twenty That's fifteen minutes. Then answer the landlord's email. Twenty five minutes. I stop at 09:40.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 0
+   }
+  },
+  {
+   "said": "Tonight I have to answer the landlord's email, which takes ten minutes. Then finish my essay, that's twenty minutes. Then call the dentist, that's twenty minutes. Then call my mom, five minutes. Then order groceries, that's ten minutes. Then do the laundry, forty five minutes. I stop at nine thirty five.",
+   "voice": "aura-2-apollo-en",
+   "truth": 0,
+   "quiet": {
+    "heard": "Tonight, I have to answer the landlord's email, which takes ten minutes. Then fit in my essay. That's twenty minutes. Then call the dentist. That's twenty minutes. Then call my mom. Five minutes. Then order groceries. That's ten minutes. Then do the laundry, forty five minutes. I stop at 09:35.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 0
+   },
+   "crowd": {
+    "heard": "Tonight, I have to answer the landlord then call the dentist, which takes ten minutes. Then fit in my essay. That's twenty minutes. Then call the dentist. That is twenty minutes. Then call my mom. Twenty five. Five minutes. Then order groceries. That's in do the laundry. Then do the laundries. Forty five minutes. I stop at 09:35.",
+    "jobs_right": false,
+    "squawk": 0,
+    "alone": null
+   }
+  },
+  {
+   "said": "Tonight I have to fix the printer, that's five minutes. Then wash the dishes, half an hour. Then send the report to my boss, fifteen minutes. Then call the dentist, that's ten minutes. Then water the plants, an hour. I stop at nine thirty five.",
+   "voice": "aura-2-draco-en",
+   "truth": 0,
+   "quiet": {
+    "heard": "Tonight, I have to fix the printer. That's five minutes. Then wash the dishes, half an hour. Then send the report to my boss, fifteen minutes. Then call the dentist. That's ten minutes. Then water the plants, an hour. I stop at 09:35.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 0
+   },
+   "crowd": {
+    "heard": "Tonight I stop it. I have to fix the printer. That's five minutes. An hour. Then wash the dishes. Call the dentist. Half an hour. An hour. Then send the report to my boss. An hour. Fifteen minutes. Then call the dentist. That's twenty five ten minutes. I stop at ten stop at 10:00. Water the plants. I have the dentist An hour. I stop at 09:45.",
+    "jobs_right": false,
+    "squawk": 0,
+    "alone": 15
+   }
+  },
+  {
+   "said": "Tonight I have to send the report to my boss, forty minutes. Then pay my taxes, five minutes. Then wash the dishes, which takes five minutes. Then order groceries, which takes ten minutes. Then do the laundry, which takes twenty minutes, by eight thirty. I stop at eight oh five.",
+   "voice": "aura-2-hyperion-en",
+   "truth": 25,
+   "quiet": {
+    "heard": "Tonight, I have to send a report to my boss, forty minutes, then pay my taxes, five minutes, then wash the dishes, which takes five minutes, Then order groceries, which takes ten minutes. Then do the laundry, which takes twenty minutes by 08:30. I stop at 08:05.",
+    "jobs_right": true,
+    "squawk": 25,
+    "alone": 25
+   },
+   "crowd": {
+    "heard": "Tonight, I have to send a report to my boss. Forty minutes of pressure, then pay my taxes. Five new groceries, then wash the dishes, which takes five minutes. 20 Then order groceries, which takes ten minutes. How Then do the laundry, which takes twenty minutes by 08:30. The printer I stop at 09:00.",
+    "jobs_right": false,
+    "squawk": 5,
+    "alone": 0
+   }
+  },
+  {
+   "said": "Tonight I have to finish the slides, that's five minutes, by eight ten. Then pay my taxes, which takes twenty five minutes. Then answer the landlord's email, that's half an hour. Then send the invoice, which takes twenty five minutes. Then wash the dishes, that's ten minutes. I stop at nine twenty.",
+   "voice": "aura-2-luna-en",
+   "truth": 0,
+   "quiet": {
+    "heard": "Tonight, I have to finish the slides, that's five minutes, by 08:10. Then pay my taxes, which takes twenty five minutes. Then answer the landlord's email, that's half an hour. Then send the invoice, which takes twenty five minutes. Then wash the dishes. That's ten minutes. I stop at 09:20.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 0
+   },
+   "crowd": {
+    "heard": "Tonight, I have to finish the slides. That's five minutes by 08:10. Then pay my taxes, which takes twenty five minutes. Then answer the landlord's email. That's half an hour. Then send the invoice, which takes twenty five minutes, then wash the dishes. That's ten minutes. I stop at 09:20.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 0
+   }
+  },
+  {
+   "said": "Tonight I have to fix the printer, an hour. Then call the dentist, half an hour. Then pay my taxes, an hour and a half. Then send the report to my boss, twenty five minutes. I stop at ten o'clock.",
+   "voice": "aura-2-thalia-en",
+   "truth": 35,
+   "quiet": {
+    "heard": "Tonight, I have to fix the printer. An hour. Then call the dentist. Half an hour. Then pay my taxes. An hour and a half. Then send the report to my boss. Twenty five minutes. I stop at 10:00.",
+    "jobs_right": true,
+    "squawk": 35,
+    "alone": 35
+   },
+   "crowd": {
+    "heard": "Tonight, I have to fix the printer an hour. Then call the dentist half an hour. Then pay my taxes an hour and a half. Then send the report to my boss twenty five minutes. That's I stop at 10:00.",
+    "jobs_right": true,
+    "squawk": 35,
+    "alone": 35
+   }
+  },
+  {
+   "said": "Tonight I have to send the invoice, that's fifteen minutes. Then water the plants, that's fifteen minutes. Then fix the printer, that's an hour. Then order groceries, five minutes. I stop at nine ten.",
+   "voice": "aura-2-apollo-en",
+   "truth": 0,
+   "quiet": {
+    "heard": "Tonight, I have to send the invoice. That's fifteen minutes. Then one of the plants. That's fifteen minutes. Then fix the printer. That's an hour. Then order groceries, five minutes. I stop at 09:10.",
+    "jobs_right": false,
+    "squawk": 0,
+    "alone": 0
+   },
+   "crowd": {
+    "heard": "Takes a night I have to send the invoice at fourteen That's fifteen minutes. Wash the dishes. Then one of the plants fourteen That's fifteen minutes. Then fix the printer. In ten That's an hour. Then then order groceries, five minutes. I stop at 09:10.",
+    "jobs_right": false,
+    "squawk": 0,
+    "alone": 0
+   }
+  },
+  {
+   "said": "Tonight I have to water the plants, forty five minutes. Then pay my taxes, five minutes. Then answer the landlord's email, that's twenty minutes. Then fix my bike, an hour. Then send the invoice, fifteen minutes. Then fix the printer, forty minutes. I stop at ten thirty five.",
+   "voice": "aura-2-draco-en",
+   "truth": 0,
+   "quiet": {
+    "heard": "Tonight, I have to water the plants, forty five minutes. Then pay my taxes, five minutes. Then answer the landlord's email. That's twenty minutes. Then fix my bike, an hour. Then send the invoice, fifteen minutes. Then fix the printer, forty minutes. I stop at 10:35.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 0
+   },
+   "crowd": {
+    "heard": "Tonight, I have to water the planes forty five minutes, then pay my taxes five minutes, then answer the landlord's email. That's twenty minutes. Then fix my bike, and I'll Then send the invoice. Fifteen minutes Then fix the printer. Fourteen minutes. Now. I stop at 10:35.",
+    "jobs_right": true,
+    "squawk": 0,
+    "alone": 0
+   }
+  },
+  {
+   "said": "Tonight I have to fix my bike, which takes twenty five minutes. Then call my mom, which takes twenty minutes. Then order groceries, fifteen minutes. Then finish my essay, that's forty minutes. Then water the plants, which takes fifteen minutes. Then pack my suitcase, that's forty five minutes. I stop at nine twenty.",
+   "voice": "aura-2-hyperion-en",
+   "truth": 30,
+   "quiet": {
+    "heard": "Tonight, I have to fix my bike, which Chase throws. Thank Hello, mom. Which takes twenty minutes, and on a grocery is fifteen minutes. I finished my essay. That's forty minutes. And water the plants, which takes twenty minutes. And pack my circus. That's forty five minutes. I stop at 09:20.",
+    "jobs_right": false,
+    "squawk": 10,
+    "alone": 10
+   },
+   "crowd": {
+    "heard": "Tonight, I have to fix my bike, which Chase throws. And I follow-up, takes twenty minutes. And on a person That's half an hour. I finished my essay. That's forty minutes and water the pipe. Now I stop it. I twenty forty. I have to figure circus. That's why boss. I stop it.",
+    "jobs_right": false,
+    "squawk": 25,
+    "alone": 20
+   }
+  },
+  {
+   "said": "Tonight I have to call the dentist, that's fifteen minutes, by eight o'clock. Then wash the dishes, an hour. Then fix my bike, ten minutes. Then call my mom, which takes ten minutes. Then order groceries, fifteen minutes. Then water the plants, forty minutes. I stop at ten twenty five.",
+   "voice": "aura-2-luna-en",
+   "truth": 0,
+   "quiet": {
+    "heard": "Tonight, I have to call the dentist. That's fifteen minutes by 08:00. Then wash the dishes an hour, then fix my bite, ten minutes. Then call my mom, which takes ten minutes. Then order groceries, fifteen minutes. Then water the plants, forty minutes. I stop at 10:25.",
+    "jobs_right": false,
+    "squawk": 0,
+    "alone": 0
+   },
+   "crowd": {
+    "heard": "Tonight, I have to call the dentist. That's fifteen minutes by 08:00. I then wash the dishes an hour, then fix my bite in ten minutes. Answer the I then call my mom, which takes ten minutes. Have ten Then order groceries, fifteen minutes. Cool the Then water the plants, wash forty minutes. Then cool the dental. I stop at 10:25.",
+    "jobs_right": false,
+    "squawk": 0,
+    "alone": 0
+   }
+  }
+ ]
+}

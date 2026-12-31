@@ -1,0 +1,8 @@
+body { background: var(--cream); color: var(--ink); }
+main { padding: 1rem var(--edge) 5rem; max-width: 70rem; }
+h1 { font-size: clamp(2.4rem, 7vw, 5rem); line-height: 1.05; letter-spacing: -.035em; margin: 0 0 .4em; }
+h2 { font-size: clamp(1.5rem, 3.5vw, 2.4rem); line-height: 1.15; letter-spacing: -.025em; margin: 2.5em 0 .5em; }
+main p { font-size: 1.125rem; max-width: 46rem; margin: .5em 0; }
+main a { color: inherit; }
+article { border-top: 2px solid var(--ink); padding: 1.25rem 0; }
+article p { max-width: 60rem; }

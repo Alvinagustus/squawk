@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff5a1f">
+  <title>Squawk</title>
+  <meta name="description" content="Say everything you have to do tonight. The tower tells you what won't fit.">
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/static/schibsted-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/radio.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body data-state="idle">
+  <div id="flood" aria-hidden="true"></div>
+
+  <header>
+    <a href="/">Squawk</a>
+    <span id="clock"></span>
+    <button id="sound" type="button">Turn radio off</button>
+  </header>
+
+  <main>
+    <div id="words">
+      <h1 id="tower" aria-live="polite">This is the tower. Say everything you have to do tonight, and I'll tell you what won't fit.</h1>
+      <ol id="steps">
+        <li>Say your jobs, how long each one takes, and when you stop.</li>
+        <li>The tower adds it up. If it won't all fit, it asks which one to turn away.</li>
+        <li>It writes to whoever was waiting, and checks on you even after you close the page.</li>
+      </ol>
+      <div id="jobs"></div>
+      <textarea id="typed" maxlength="1500" aria-label="Everything you have to do tonight, and when you stop" placeholder="Pay my taxes, call the dentist. I stop at eleven." hidden></textarea>
+    </div>
+  </main>
+  <section id="away" hidden></section>
+
+  <section id="proof">
+    <p class="big">I was tested on 80 spoken nights. In a quiet room I got 75 right, to the minute.</p>
+    <p class="big">With three people talking over the speaker, 51. So I show you every job I heard, and you can tap one to fix it.</p>
+    <p class="big" id="woke" hidden></p>
+    <p class="big" id="owner" hidden></p>
+    <p>The voices were computer voices and the nights were made up by a script, in four rounds with fixes in between. The same AI model doing the sums by itself got 78 and 45. It can add up a night, but it doesn't keep watch over one.</p>
+    <p><a href="/static/results.html">See every night, what was said and what I heard</a></p>
+  </section>
+
+  <footer>
+    <p>Your voice and words go to Deepgram and an AI model to be understood. Recordings aren't kept, and <span id="kept">your plan is deleted after a day</span>. Squawk never sends a message for you.</p>
+    <button id="again" type="button" hidden>Start a new night</button>
+  </footer>
+
+  <div id="bar"></div>
+</body>
+</html>
